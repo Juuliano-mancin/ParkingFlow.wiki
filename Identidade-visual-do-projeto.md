@@ -2,6 +2,7 @@
 
 ## ✅ Logotipo do projeto:
 <img width="554" height="515" alt="Logo Parking Flow" src="https://github.com/user-attachments/assets/1783dc2e-d369-44ca-aa73-df30b9023376" />
+
 ### Fonte utilizada: Lilita One
 
 ## 🎨 Paleta de Cores:
