@@ -11,7 +11,7 @@
 ### - #F8F8F8: Branco 
 ### - #4B4B4B: Cinza
 
-<img width="1103" height="523" alt="Paleta de cores" src="https://github.com/user-attachments/assets/1bd2db4c-6f14-4916-bfad-ff8cfdbd8172" />
+<img width="1000" height="500" alt="Paleta de cores" src="https://github.com/user-attachments/assets/1bd2db4c-6f14-4916-bfad-ff8cfdbd8172" />
 
 ## 📝 Fontes Tipográficas:
 ### - Noto Sans: títulos das páginas
